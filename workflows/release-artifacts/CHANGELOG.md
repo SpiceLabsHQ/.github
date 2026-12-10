@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.4](https://github.com/SpiceLabsHQ/.github/compare/release-artifacts-v1.0.3...release-artifacts-v1.0.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#307](https://github.com/SpiceLabsHQ/.github/issues/307)) ([3f6f470](https://github.com/SpiceLabsHQ/.github/commit/3f6f47025f84e0372d82d37aea69cc7b01af50e7))
+* **deps:** update sigstore/cosign-installer action to v4.1.3 ([#293](https://github.com/SpiceLabsHQ/.github/issues/293)) ([47c8b2d](https://github.com/SpiceLabsHQ/.github/commit/47c8b2d5ca64100b148822722aa67aba24c39b22))
+
 ## [1.0.3](https://github.com/SpiceLabsHQ/.github/compare/release-artifacts-v1.0.2...release-artifacts-v1.0.3) (2026-09-26)
 
 
