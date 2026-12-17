@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.3](https://github.com/SpiceLabsHQ/.github/compare/release-please-v1.1.2...release-please-v1.1.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update actions/create-github-app-token action to v3.3.0 ([#286](https://github.com/SpiceLabsHQ/.github/issues/286)) ([65af00b](https://github.com/SpiceLabsHQ/.github/commit/65af00b33eb73fc7a958e77071437cfa10823006))
+* **deps:** update actions/create-github-app-token action to v3.4.0 ([#301](https://github.com/SpiceLabsHQ/.github/issues/301)) ([c522949](https://github.com/SpiceLabsHQ/.github/commit/c522949125029ec7a4c97cf94408af57757bfc7a))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#310](https://github.com/SpiceLabsHQ/.github/issues/310)) ([4efdf2c](https://github.com/SpiceLabsHQ/.github/commit/4efdf2c1deaa8da91ae4b293476aee72c7dcbb63))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#311](https://github.com/SpiceLabsHQ/.github/issues/311)) ([e2c8832](https://github.com/SpiceLabsHQ/.github/commit/e2c8832bb03ee7726bb5d01a6974a118d6df8ea1))
+
 ## [1.1.2](https://github.com/SpiceLabsHQ/.github/compare/release-please-v1.1.1...release-please-v1.1.2) (2026-08-22)
 
 
