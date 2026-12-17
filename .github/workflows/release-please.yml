@@ -148,7 +148,7 @@ jobs:
       # consistency barrier can sit between the two.
       - name: Run release-please — publish releases (pass 1)
         id: release
-        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 # v5.0.1
+        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         with:
           # Prefer the App token when minted; otherwise GITHUB_TOKEN. The
           # `||` here works because `steps.app-token.outputs.token` is the
@@ -216,7 +216,7 @@ jobs:
       # everything pass 1 just published.
       - name: Run release-please — open release PRs (pass 2)
         id: release-please
-        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 # v5.0.1
+        uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         with:
           token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
           config-file: ${{ inputs.config_file }}
