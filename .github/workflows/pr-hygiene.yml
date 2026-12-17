@@ -123,7 +123,7 @@ jobs:
       - name: Post sticky comment on title failure
         if: always() && steps.lint.outputs.error_message != null
         # SHA-pinned to v3.0.4 (third-party).
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
         with:
           header: pr-hygiene-title
           message: |
@@ -151,7 +151,7 @@ jobs:
       # comment so the PR isn't littered with a "you fixed it" trail.
       - name: Clear sticky comment on title pass
         if: steps.lint.outputs.error_message == null
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
         with:
           header: pr-hygiene-title
           delete: true
@@ -260,7 +260,7 @@ jobs:
         # not turn this into a red X. `continue-on-error: true` keeps the step
         # outcome visible in the logs but lets the job exit 0 regardless.
         continue-on-error: true
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
         with:
           header: pr-hygiene-size
           message: ${{ steps.size.outputs.message }}
@@ -271,7 +271,7 @@ jobs:
         # See note on the post step: the non-blocking guarantee must hold even
         # if the comment-delete call transiently fails.
         continue-on-error: true
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
         with:
           header: pr-hygiene-size
           delete: true
