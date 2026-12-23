@@ -437,7 +437,7 @@ jobs:
         if: github.event_name == 'pull_request' && steps.decide.outputs.nag == 'true'
         continue-on-error: true
         # SHA-pinned to v3.0.4 (third-party).
-        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token || github.token }}
           header: pepper-draft-guidance
@@ -456,7 +456,7 @@ jobs:
       - name: Clear draft guidance
         if: github.event_name == 'pull_request' && steps.decide.outputs.nag != 'true'
         continue-on-error: true
-        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c # v4.0.0
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token || github.token }}
           header: pepper-draft-guidance
