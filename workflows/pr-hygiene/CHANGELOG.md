@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.2.0](https://github.com/SpiceLabsHQ/.github/compare/pr-hygiene-v1.1.2...pr-hygiene-v1.2.0) (2026-12-26)
+
+
+### Features
+
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#312](https://github.com/SpiceLabsHQ/.github/issues/312)) ([68f4b36](https://github.com/SpiceLabsHQ/.github/commit/68f4b363f335f747145dce4532a21c9e7434d731))
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#307](https://github.com/SpiceLabsHQ/.github/issues/307)) ([3f6f470](https://github.com/SpiceLabsHQ/.github/commit/3f6f47025f84e0372d82d37aea69cc7b01af50e7))
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.3 ([#304](https://github.com/SpiceLabsHQ/.github/issues/304)) ([8496608](https://github.com/SpiceLabsHQ/.github/commit/849660860093daa8bd83d295f8067e4c1ca72aee))
+* **deps:** update marocchino/sticky-pull-request-comment action to v4.0.2 ([#315](https://github.com/SpiceLabsHQ/.github/issues/315)) ([e3fd545](https://github.com/SpiceLabsHQ/.github/commit/e3fd545f71ae696f89a3b4d00ab008e35f407180))
+* **deps:** update sigstore/cosign-installer action to v4.1.3 ([#293](https://github.com/SpiceLabsHQ/.github/issues/293)) ([47c8b2d](https://github.com/SpiceLabsHQ/.github/commit/47c8b2d5ca64100b148822722aa67aba24c39b22))
+
 ## [1.1.2](https://github.com/SpiceLabsHQ/.github/compare/pr-hygiene-v1.1.1...pr-hygiene-v1.1.2) (2026-09-26)
 
 
