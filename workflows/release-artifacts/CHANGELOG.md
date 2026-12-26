@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.4](https://github.com/SpiceLabsHQ/.github/compare/release-artifacts-v1.0.3...release-artifacts-v1.0.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#307](https://github.com/SpiceLabsHQ/.github/issues/307)) ([3f6f470](https://github.com/SpiceLabsHQ/.github/commit/3f6f47025f84e0372d82d37aea69cc7b01af50e7))
+* **deps:** update anchore/sbom-action action to v0.24.3 ([#272](https://github.com/SpiceLabsHQ/.github/issues/272)) ([4b207d6](https://github.com/SpiceLabsHQ/.github/commit/4b207d6b8323f60e19d2b32d9dde774ab8622117))
+* **deps:** update anchore/sbom-action action to v0.24.4 ([#306](https://github.com/SpiceLabsHQ/.github/issues/306)) ([edbf047](https://github.com/SpiceLabsHQ/.github/commit/edbf04767b09b48c9af8b81a0b4eb8bf1f112593))
+* **deps:** update sigstore/cosign-installer action to v4.1.3 ([#293](https://github.com/SpiceLabsHQ/.github/issues/293)) ([47c8b2d](https://github.com/SpiceLabsHQ/.github/commit/47c8b2d5ca64100b148822722aa67aba24c39b22))
+
 ## [1.0.3](https://github.com/SpiceLabsHQ/.github/compare/release-artifacts-v1.0.2...release-artifacts-v1.0.3) (2026-09-26)
 
 
