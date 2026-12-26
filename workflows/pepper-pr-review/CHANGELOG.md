@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.15.0](https://github.com/SpiceLabsHQ/.github/compare/pepper-pr-review-v1.14.0...pepper-pr-review-v1.15.0) (2026-12-26)
+
+
+### Features
+
+* **deps:** update marocchino/sticky-pull-request-comment action to v4 ([#312](https://github.com/SpiceLabsHQ/.github/issues/312)) ([68f4b36](https://github.com/SpiceLabsHQ/.github/commit/68f4b363f335f747145dce4532a21c9e7434d731))
+
+
+### Bug Fixes
+
+* **deps:** update marocchino/sticky-pull-request-comment action to v4.0.2 ([#315](https://github.com/SpiceLabsHQ/.github/issues/315)) ([e3fd545](https://github.com/SpiceLabsHQ/.github/commit/e3fd545f71ae696f89a3b4d00ab008e35f407180))
+
 ## [1.14.0](https://github.com/SpiceLabsHQ/.github/compare/pepper-pr-review-v1.13.2...pepper-pr-review-v1.14.0) (2026-11-18)
 
 
